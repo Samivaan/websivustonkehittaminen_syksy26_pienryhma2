@@ -1,0 +1,65 @@
+:root {
+  --bg-color: #73d8da;        
+  --text-color: #010712;      
+  --primary-color: #2563eb;   
+  --secondary-color: #443fc5; 
+  --surface-color: #f8fafc;   
+}
+h1 {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 36px;
+  font-weight: 700;       
+  font-style: apostrophe;     
+  color: #339cbf;
+  -webkit-text-stroke: 1px #010712;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 600px;
+  background-color: var(--primary-color);
+  border:#010712 solid 5px;
+}
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+
+a {
+  color: var(--primary-color);
+}
+
+
+.cards {
+  color: var(--text-color);
+}
+.cards {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 24px;
+  font-weight: 700;       
+  font-style: apostrophe;     
+  color: #339cbf;
+  border:#010712 solid 5px;
+}
+grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.grid-heading {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.grid-item {
+  border: 1px solid #161719;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #ffffff;
+  max-width: 1070px;
+}
