@@ -1,5 +1,5 @@
 :root {
-  --bg-color: #299496;        
+  --bg-color: #357ec3;        
   --text-color: #010712;      
   --primary-color: #2563eb;   
   --secondary-color: #443fc5; 
@@ -143,7 +143,7 @@ img {
 form {
   max-width: 500px; 
   width: 90%;       
-  margin: 0 auto;
+  margin: 0;
 }
 
 input, textarea, select {
