@@ -152,3 +152,20 @@ input, textarea, select {
   margin-bottom: 15px;     
   font-size: 16px;        
 }
+.cat-image {
+  position: absolute; 
+  top: 325px;         
+  right: 235px;         
+  width: 250px;       
+  height: 447px;
+  max-width: 40%;
+}
+@media (max-width: 768px) {
+  .cat-image {
+    position: static;     
+    display: block;       
+    width: 80%;          
+    max-width: 300px;
+    margin: 20px auto;    
+  }
+}
