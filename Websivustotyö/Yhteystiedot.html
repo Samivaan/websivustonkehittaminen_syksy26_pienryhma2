@@ -78,6 +78,24 @@
     </ul>
   </div>
 </div>
+<section>
+  <h2>Ota yhteyttä</h2>
+  <form action="/laheta" method="POST">
+    <label for="nimi">Nimi:</label>
+    <input type="text" id="nimi" name="nimi" required>
+
+    <label for="sahkoposti">Sähköposti:</label>
+    <input type="email" id="sahkoposti" name="sahkoposti" required>
+
+    <label for="viesti">Viesti:</label>
+    <textarea id="viesti" name="viesti" rows="4"></textarea>
+
+    <button type="submit">Lähetä</button>
+  </form>
+</section>
 </main>
+<footer>
+  <p>&copy; 2023 Kissojen maailma. Kaikki oikeudet pidätetään.</p>
+</footer>
 </body>
 </html>
