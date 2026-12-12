@@ -11,10 +11,13 @@
 }
 
 body {
-  background-color: var(--bg-color) !important;
-  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   margin: 0;
   padding: 2rem;
+  background-color: var(--bg-color) !important;
+  color: var(--text-color);
   font-family: Arial, sans-serif;
 }
 
@@ -168,4 +171,8 @@ input, textarea, select {
     max-width: 300px;
     margin: 20px auto;    
   }
+}
+
+main {
+  flex: 1;
 }
