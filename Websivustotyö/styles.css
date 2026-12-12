@@ -156,20 +156,18 @@ input, textarea, select {
   font-size: 16px;        
 }
 .cat-image {
-  position: absolute; 
-  top: 325px;         
-  right: 235px;         
-  width: 250px;       
+  width: 100%;
+  max-width: 250px;
   height: 447px;
-  max-width: 40%;
+  object-fit: cover;
+  border-radius: 8px;
 }
+
 @media (max-width: 768px) {
   .cat-image {
-    position: static;     
-    display: block;       
-    width: 80%;          
     max-width: 300px;
-    margin: 20px auto;    
+    height: auto;
+    margin: 20px auto;
   }
 }
 
